@@ -1,0 +1,250 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "critui",
+  "homepage": "https://critui.com",
+  "items": [
+    {
+      "name": "online-status-badge",
+      "type": "registry:component",
+      "title": "Online Status Badge",
+      "description": "Presence dot with a text label: online, in game, away or offline.",
+      "cssVars": {
+        "light": {
+          "success": "oklch(0.6 0.16 150)",
+          "warning": "oklch(0.7 0.16 75)"
+        },
+        "dark": {
+          "success": "oklch(0.8 0.17 150)",
+          "warning": "oklch(0.83 0.15 80)"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/critui/online-status-badge.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "rank-badge",
+      "type": "registry:component",
+      "title": "Rank Badge",
+      "description": "Rank name with an optional level block.",
+      "files": [
+        {
+          "path": "registry/critui/rank-badge.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "xp-bar",
+      "type": "registry:component",
+      "title": "XP Bar",
+      "description": "Accessible experience progress bar with level and value readout.",
+      "files": [
+        {
+          "path": "registry/critui/xp-bar.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "keybind-hint",
+      "type": "registry:component",
+      "title": "Keybind Hint",
+      "description": "Keyboard shortcut keys with an optional action label.",
+      "files": [
+        {
+          "path": "registry/critui/keybind-hint.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "achievement-toast",
+      "type": "registry:component",
+      "title": "Achievement Toast",
+      "description": "Announced, auto-dismissing achievement notification.",
+      "dependencies": [
+        "lucide-react",
+        "tw-animate-css"
+      ],
+      "files": [
+        {
+          "path": "registry/critui/achievement-toast.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "player-card",
+      "type": "registry:component",
+      "title": "Player Card",
+      "description": "Player row with avatar, presence, rank and a slot for actions.",
+      "registryDependencies": [
+        "https://critui.com/r/online-status-badge.json",
+        "https://critui.com/r/rank-badge.json"
+      ],
+      "files": [
+        {
+          "path": "registry/critui/player-card.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "rarity-badge",
+      "type": "registry:component",
+      "title": "Rarity Badge",
+      "description": "Item rarity label from common to legendary.",
+      "cssVars": {
+        "light": {
+          "rarity-common": "oklch(0.5 0.01 250)",
+          "rarity-uncommon": "oklch(0.55 0.15 150)",
+          "rarity-rare": "oklch(0.55 0.17 250)",
+          "rarity-epic": "oklch(0.55 0.21 305)",
+          "rarity-legendary": "oklch(0.62 0.17 60)"
+        },
+        "dark": {
+          "rarity-common": "oklch(0.75 0.01 250)",
+          "rarity-uncommon": "oklch(0.8 0.17 150)",
+          "rarity-rare": "oklch(0.75 0.14 245)",
+          "rarity-epic": "oklch(0.74 0.17 305)",
+          "rarity-legendary": "oklch(0.82 0.16 75)"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/critui/rarity-badge.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "item-tooltip",
+      "type": "registry:component",
+      "title": "Item Tooltip",
+      "description": "Item detail card with rarity, stats and description.",
+      "registryDependencies": [
+        "https://critui.com/r/rarity-badge.json"
+      ],
+      "files": [
+        {
+          "path": "registry/critui/item-tooltip.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "item-slot",
+      "type": "registry:component",
+      "title": "Item Slot",
+      "description": "Inventory slot with rarity border, quantity and a hover and focus tooltip.",
+      "registryDependencies": [
+        "https://critui.com/r/rarity-badge.json"
+      ],
+      "files": [
+        {
+          "path": "registry/critui/item-slot.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "health-meter",
+      "type": "registry:component",
+      "title": "Health Meter",
+      "description": "Health bar with an optional shield layer and low-health colours.",
+      "cssVars": {
+        "light": {
+          "success": "oklch(0.6 0.16 150)",
+          "warning": "oklch(0.7 0.16 75)"
+        },
+        "dark": {
+          "success": "oklch(0.8 0.17 150)",
+          "warning": "oklch(0.83 0.15 80)"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/critui/health-meter.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "cooldown-indicator",
+      "type": "registry:component",
+      "title": "Cooldown Indicator",
+      "description": "Ability icon with a radial cooldown sweep and countdown.",
+      "files": [
+        {
+          "path": "registry/critui/cooldown-indicator.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "server-card",
+      "type": "registry:component",
+      "title": "Server Card",
+      "description": "Server row with player count, ping, favourite toggle and join action.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "cssVars": {
+        "light": {
+          "success": "oklch(0.6 0.16 150)",
+          "warning": "oklch(0.7 0.16 75)"
+        },
+        "dark": {
+          "success": "oklch(0.8 0.17 150)",
+          "warning": "oklch(0.83 0.15 80)"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/critui/server-card.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "tactical",
+      "type": "registry:theme",
+      "title": "Tactical",
+      "description": "Charcoal surfaces, solid borders and one signal accent.",
+      "cssVars": {
+        "dark": {
+          "background": "oklch(0.155 0.006 250)",
+          "foreground": "oklch(0.95 0.004 250)",
+          "card": "oklch(0.195 0.007 250)",
+          "card-foreground": "oklch(0.95 0.004 250)",
+          "popover": "oklch(0.215 0.008 250)",
+          "popover-foreground": "oklch(0.95 0.004 250)",
+          "primary": "oklch(0.88 0.2 128)",
+          "primary-foreground": "oklch(0.2 0.03 128)",
+          "secondary": "oklch(0.255 0.008 250)",
+          "secondary-foreground": "oklch(0.95 0.004 250)",
+          "muted": "oklch(0.235 0.007 250)",
+          "muted-foreground": "oklch(0.7 0.012 250)",
+          "accent": "oklch(0.275 0.009 250)",
+          "accent-foreground": "oklch(0.95 0.004 250)",
+          "destructive": "oklch(0.7 0.19 25)",
+          "success": "oklch(0.8 0.17 150)",
+          "warning": "oklch(0.83 0.15 80)",
+          "border": "oklch(0.33 0.01 250)",
+          "input": "oklch(0.33 0.01 250)",
+          "ring": "oklch(0.88 0.2 128)",
+          "radius": "0.125rem",
+          "rarity-common": "oklch(0.75 0.01 250)",
+          "rarity-uncommon": "oklch(0.8 0.17 150)",
+          "rarity-rare": "oklch(0.75 0.14 245)",
+          "rarity-epic": "oklch(0.74 0.17 305)",
+          "rarity-legendary": "oklch(0.82 0.16 75)"
+        }
+      }
+    }
+  ]
+}
