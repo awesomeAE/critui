@@ -29,7 +29,7 @@ export function ItemSlot({
         aria-pressed={selected}
         aria-describedby={tooltip ? tooltipId : undefined}
         className={cn(
-          "relative flex size-14 items-center justify-center rounded-sm border bg-muted text-foreground outline-none transition-colors hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background disabled:cursor-not-allowed disabled:opacity-50 aria-pressed:bg-accent motion-reduce:transition-none [&_svg]:size-6",
+          "relative flex size-14 items-center justify-center rounded-[var(--crit-radius,var(--radius-sm))] border-[length:var(--crit-border,1px)] shadow-[var(--crit-shadow,0_0_#0000)] bg-muted text-foreground outline-none transition-colors hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background disabled:cursor-not-allowed disabled:opacity-50 aria-pressed:bg-accent motion-reduce:transition-none [&_svg]:size-6",
           rarity ? rarityStyles[rarity].border : "border-border",
           !children && "border-dashed bg-transparent",
           className,
@@ -38,7 +38,7 @@ export function ItemSlot({
       >
         {children}
         {quantity !== undefined && quantity > 1 && (
-          <span className="absolute right-0.5 bottom-0 font-mono text-[0.6875rem] font-semibold tabular-nums">
+          <span className="absolute right-0.5 bottom-0 font-[family-name:var(--crit-font,var(--font-mono))] [font-style:var(--crit-italic,normal)] text-[0.6875rem] font-semibold tabular-nums">
             {quantity}
           </span>
         )}

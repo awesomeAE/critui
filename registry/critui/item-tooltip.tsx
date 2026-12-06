@@ -21,7 +21,7 @@ export function ItemTooltip({
   return (
     <div
       className={cn(
-        "grid w-56 gap-2 rounded-sm border border-t-2 border-border bg-popover p-3 text-left text-popover-foreground shadow-lg",
+        "grid w-56 gap-2 rounded-[var(--crit-radius,var(--radius-sm))] border-[length:var(--crit-border,1px)] border-t-2 border-border bg-popover p-3 text-left text-popover-foreground shadow-lg",
         rarityStyles[rarity].top,
         className,
       )}
@@ -32,7 +32,7 @@ export function ItemTooltip({
         <span className="flex items-center gap-2">
           <RarityBadge rarity={rarity} />
           {type && (
-            <span className="font-mono text-[0.6875rem] tracking-wide text-muted-foreground uppercase">
+            <span className="font-[family-name:var(--crit-font,var(--font-mono))] [font-style:var(--crit-italic,normal)] text-[0.6875rem] tracking-wide text-muted-foreground uppercase">
               {type}
             </span>
           )}
@@ -43,7 +43,7 @@ export function ItemTooltip({
           {stats.map((stat) => (
             <div key={stat.label} className="flex justify-between gap-4">
               <dt className="text-muted-foreground">{stat.label}</dt>
-              <dd className="font-mono tabular-nums">{stat.value}</dd>
+              <dd className="font-[family-name:var(--crit-font,var(--font-mono))] [font-style:var(--crit-italic,normal)] tabular-nums">{stat.value}</dd>
             </div>
           ))}
         </dl>

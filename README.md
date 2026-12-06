@@ -12,11 +12,34 @@ Your project needs [shadcn/ui](https://ui.shadcn.com/docs/installation) set up. 
 npx shadcn@latest add https://critui.com/r/player-card.json
 ```
 
-The Tactical theme (charcoal surfaces, solid borders, one accent) is optional:
+Or register the namespace once and install by name:
 
 ```bash
-npx shadcn@latest add https://critui.com/r/tactical.json
+npx shadcn@latest registry add @critui=https://critui.com/r/{name}.json
+npx shadcn@latest add @critui/xp-bar @critui/health-meter
 ```
+
+## Styles
+
+Every component reads its colours, corners, borders, font and bar fills from CSS variables, so one set of components takes five looks. Tactical sets your theme's root colours; the other four apply to everything inside an element with their `data-style` and bring their own Google font.
+
+| Style | Look | Install name |
+| --- | --- | --- |
+| Tactical | Charcoal surfaces, solid borders, one accent | `tactical` |
+| Heist | Open-world crime: black outlines, slanted bars, condensed font | `style-heist` |
+| Voxel | Blocky sandbox: square edges, bevels, segmented bars, pixel font | `style-voxel` |
+| Storm | Battle royale: slanted bars, drop shadows, glossy fills | `style-storm` |
+| Brick | Kids' sandbox: chunky rounded blocks, thick outlines, round font | `style-brick` |
+
+```bash
+npx shadcn@latest add https://critui.com/r/style-voxel.json
+```
+
+```tsx
+<main data-style="voxel">…</main>
+```
+
+Compare them live at [critui.com/docs/styles](https://critui.com/docs/styles).
 
 ## Components
 

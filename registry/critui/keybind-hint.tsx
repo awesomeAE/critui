@@ -19,7 +19,7 @@ export function KeybindHint({
         {keys.map((key, index) => (
           <Fragment key={key}>
             {index > 0 && <span aria-hidden>+</span>}
-            <kbd className="inline-flex h-5 min-w-5 items-center justify-center rounded-sm border border-b-2 border-border bg-muted px-1 font-mono text-[0.6875rem] font-medium text-foreground uppercase">
+            <kbd className="inline-flex h-5 min-w-5 items-center justify-center rounded-[var(--crit-radius,var(--radius-sm))] border-[length:var(--crit-border,1px)] shadow-[var(--crit-shadow,0_0_#0000)] border-b-2 border-border bg-muted px-1 font-[family-name:var(--crit-font,var(--font-mono))] [font-style:var(--crit-italic,normal)] text-[0.6875rem] font-medium text-foreground uppercase">
               {key}
             </kbd>
           </Fragment>

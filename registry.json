@@ -245,6 +245,265 @@
           "rarity-legendary": "oklch(0.82 0.16 75)"
         }
       }
+    },
+    {
+      "name": "font-crit-voxel",
+      "type": "registry:font",
+      "title": "Voxel font",
+      "description": "Display font of the Voxel style.",
+      "font": {
+        "family": "'Pixelify Sans', monospace",
+        "provider": "google",
+        "import": "Pixelify_Sans",
+        "variable": "--font-crit-voxel",
+        "subsets": [
+          "latin"
+        ],
+        "selector": "[data-style=\"voxel\"]",
+        "dependency": "@fontsource/pixelify-sans"
+      }
+    },
+    {
+      "name": "style-voxel",
+      "type": "registry:item",
+      "title": "Voxel style",
+      "description": "Blocky sandbox look: square edges, bevels, segmented bars and a pixel font.",
+      "registryDependencies": [
+        "https://critui.com/r/font-crit-voxel.json"
+      ],
+      "css": {
+        "@layer base": {
+          "[data-style=\"voxel\"]": {
+            "--background": "oklch(0.27 0.012 70)",
+            "--foreground": "oklch(0.96 0.01 90)",
+            "--card": "oklch(0.34 0.014 70)",
+            "--card-foreground": "oklch(0.96 0.01 90)",
+            "--popover": "oklch(0.34 0.014 70)",
+            "--popover-foreground": "oklch(0.96 0.01 90)",
+            "--primary": "oklch(0.74 0.18 138)",
+            "--primary-foreground": "oklch(0.2 0.05 138)",
+            "--muted": "oklch(0.22 0.01 70)",
+            "--muted-foreground": "oklch(0.78 0.015 80)",
+            "--accent": "oklch(0.4 0.015 70)",
+            "--accent-foreground": "oklch(0.96 0.01 90)",
+            "--border": "oklch(0.12 0.005 70)",
+            "--ring": "oklch(0.85 0.16 95)",
+            "--destructive": "oklch(0.65 0.21 28)",
+            "--success": "oklch(0.74 0.18 138)",
+            "--warning": "oklch(0.83 0.16 85)",
+            "--crit-radius": "0",
+            "--crit-border": "2px",
+            "--crit-font": "var(--font-crit-voxel, 'Pixelify Sans', monospace)",
+            "--crit-italic": "normal",
+            "--crit-shadow": "inset -3px -3px 0 rgb(0 0 0 / 0.35), inset 3px 3px 0 rgb(255 255 255 / 0.16)",
+            "--crit-skew": "0deg",
+            "--crit-bar": "0.875rem",
+            "--crit-fill": "repeating-linear-gradient(90deg, transparent 0 10px, rgb(0 0 0 / 0.28) 10px 12px)",
+            "--rarity-common": "oklch(0.75 0.01 250)",
+            "--rarity-uncommon": "oklch(0.8 0.17 150)",
+            "--rarity-rare": "oklch(0.75 0.14 245)",
+            "--rarity-epic": "oklch(0.74 0.17 305)",
+            "--rarity-legendary": "oklch(0.82 0.16 75)",
+            "background-color": "var(--background)",
+            "color": "var(--foreground)"
+          }
+        }
+      }
+    },
+    {
+      "name": "font-crit-storm",
+      "type": "registry:font",
+      "title": "Storm font",
+      "description": "Display font of the Storm style.",
+      "font": {
+        "family": "'Lilita One', sans-serif",
+        "provider": "google",
+        "import": "Lilita_One",
+        "variable": "--font-crit-storm",
+        "subsets": [
+          "latin"
+        ],
+        "selector": "[data-style=\"storm\"]",
+        "dependency": "@fontsource/lilita-one",
+        "weight": [
+          "400"
+        ]
+      }
+    },
+    {
+      "name": "style-storm",
+      "type": "registry:item",
+      "title": "Storm style",
+      "description": "Battle royale look: slanted bars, hard drop shadows, glossy fills and a bold display font.",
+      "registryDependencies": [
+        "https://critui.com/r/font-crit-storm.json"
+      ],
+      "css": {
+        "@layer base": {
+          "[data-style=\"storm\"]": {
+            "--background": "oklch(0.3 0.11 252)",
+            "--foreground": "oklch(0.98 0.01 250)",
+            "--card": "oklch(0.38 0.13 250)",
+            "--card-foreground": "oklch(0.98 0.01 250)",
+            "--popover": "oklch(0.38 0.13 250)",
+            "--popover-foreground": "oklch(0.98 0.01 250)",
+            "--primary": "oklch(0.9 0.18 98)",
+            "--primary-foreground": "oklch(0.25 0.06 98)",
+            "--muted": "oklch(0.22 0.09 254)",
+            "--muted-foreground": "oklch(0.85 0.05 245)",
+            "--accent": "oklch(0.46 0.14 248)",
+            "--accent-foreground": "oklch(0.98 0.01 250)",
+            "--border": "oklch(0.15 0.05 255)",
+            "--ring": "oklch(0.9 0.18 98)",
+            "--destructive": "oklch(0.68 0.22 25)",
+            "--success": "oklch(0.82 0.2 145)",
+            "--warning": "oklch(0.86 0.17 75)",
+            "--crit-radius": "0.375rem",
+            "--crit-border": "2px",
+            "--crit-font": "var(--font-crit-storm, 'Lilita One', sans-serif)",
+            "--crit-italic": "italic",
+            "--crit-shadow": "3px 3px 0 rgb(0 0 0 / 0.45)",
+            "--crit-skew": "-12deg",
+            "--crit-bar": "0.75rem",
+            "--crit-fill": "linear-gradient(180deg, rgb(255 255 255 / 0.4), transparent 55%)",
+            "--rarity-common": "oklch(0.75 0.01 250)",
+            "--rarity-uncommon": "oklch(0.8 0.17 150)",
+            "--rarity-rare": "oklch(0.75 0.14 245)",
+            "--rarity-epic": "oklch(0.74 0.17 305)",
+            "--rarity-legendary": "oklch(0.82 0.16 75)",
+            "background-color": "var(--background)",
+            "color": "var(--foreground)"
+          }
+        }
+      }
+    },
+    {
+      "name": "font-crit-heist",
+      "type": "registry:font",
+      "title": "Heist font",
+      "description": "Display font of the Heist style.",
+      "font": {
+        "family": "'Oswald', sans-serif",
+        "provider": "google",
+        "import": "Oswald",
+        "variable": "--font-crit-heist",
+        "subsets": [
+          "latin"
+        ],
+        "selector": "[data-style=\"heist\"]",
+        "dependency": "@fontsource-variable/oswald"
+      }
+    },
+    {
+      "name": "style-heist",
+      "type": "registry:item",
+      "title": "Heist style",
+      "description": "Open-world crime look: hard black outlines, slanted bars, a hot accent and a tall condensed font.",
+      "registryDependencies": [
+        "https://critui.com/r/font-crit-heist.json"
+      ],
+      "css": {
+        "@layer base": {
+          "[data-style=\"heist\"]": {
+            "--background": "oklch(0.15 0.008 30)",
+            "--foreground": "oklch(0.97 0.005 30)",
+            "--card": "oklch(0.2 0.01 30)",
+            "--card-foreground": "oklch(0.97 0.005 30)",
+            "--popover": "oklch(0.2 0.01 30)",
+            "--popover-foreground": "oklch(0.97 0.005 30)",
+            "--primary": "oklch(0.72 0.2 5)",
+            "--primary-foreground": "oklch(0.15 0.03 5)",
+            "--muted": "oklch(0.25 0.01 30)",
+            "--muted-foreground": "oklch(0.74 0.01 30)",
+            "--accent": "oklch(0.3 0.012 30)",
+            "--accent-foreground": "oklch(0.97 0.005 30)",
+            "--border": "oklch(0.05 0 0)",
+            "--ring": "oklch(0.72 0.2 5)",
+            "--destructive": "oklch(0.66 0.22 25)",
+            "--success": "oklch(0.78 0.19 148)",
+            "--warning": "oklch(0.85 0.16 85)",
+            "--crit-radius": "0",
+            "--crit-border": "2px",
+            "--crit-font": "var(--font-crit-heist, 'Oswald', sans-serif)",
+            "--crit-italic": "normal",
+            "--crit-shadow": "0 3px 0 rgb(0 0 0 / 0.7)",
+            "--crit-skew": "-6deg",
+            "--crit-bar": "0.625rem",
+            "--crit-fill": "linear-gradient(90deg, transparent 40%, rgb(255 255 255 / 0.28))",
+            "--rarity-common": "oklch(0.75 0.01 250)",
+            "--rarity-uncommon": "oklch(0.8 0.17 150)",
+            "--rarity-rare": "oklch(0.75 0.14 245)",
+            "--rarity-epic": "oklch(0.74 0.17 305)",
+            "--rarity-legendary": "oklch(0.82 0.16 75)",
+            "background-color": "var(--background)",
+            "color": "var(--foreground)"
+          }
+        }
+      }
+    },
+    {
+      "name": "font-crit-brick",
+      "type": "registry:font",
+      "title": "Brick font",
+      "description": "Display font of the Brick style.",
+      "font": {
+        "family": "'Fredoka', sans-serif",
+        "provider": "google",
+        "import": "Fredoka",
+        "variable": "--font-crit-brick",
+        "subsets": [
+          "latin"
+        ],
+        "selector": "[data-style=\"brick\"]",
+        "dependency": "@fontsource-variable/fredoka"
+      }
+    },
+    {
+      "name": "style-brick",
+      "type": "registry:item",
+      "title": "Brick style",
+      "description": "Kids' sandbox look: chunky rounded blocks, thick outlines, raised shadows and a friendly round font.",
+      "registryDependencies": [
+        "https://critui.com/r/font-crit-brick.json"
+      ],
+      "css": {
+        "@layer base": {
+          "[data-style=\"brick\"]": {
+            "--background": "oklch(0.95 0.025 235)",
+            "--foreground": "oklch(0.24 0.04 255)",
+            "--card": "oklch(1 0 0)",
+            "--card-foreground": "oklch(0.24 0.04 255)",
+            "--popover": "oklch(1 0 0)",
+            "--popover-foreground": "oklch(0.24 0.04 255)",
+            "--primary": "oklch(0.5 0.2 255)",
+            "--primary-foreground": "oklch(1 0 0)",
+            "--muted": "oklch(0.89 0.035 240)",
+            "--muted-foreground": "oklch(0.42 0.04 255)",
+            "--accent": "oklch(0.85 0.05 240)",
+            "--accent-foreground": "oklch(0.24 0.04 255)",
+            "--border": "oklch(0.24 0.04 255)",
+            "--ring": "oklch(0.5 0.2 255)",
+            "--destructive": "oklch(0.56 0.22 27)",
+            "--success": "oklch(0.6 0.17 150)",
+            "--warning": "oklch(0.7 0.16 65)",
+            "--crit-radius": "0.75rem",
+            "--crit-border": "3px",
+            "--crit-font": "var(--font-crit-brick, 'Fredoka', sans-serif)",
+            "--crit-italic": "normal",
+            "--crit-shadow": "0 4px 0 oklch(0.24 0.04 255)",
+            "--crit-skew": "0deg",
+            "--crit-bar": "1rem",
+            "--crit-fill": "linear-gradient(180deg, rgb(255 255 255 / 0.4) 0 35%, transparent 35%)",
+            "--rarity-common": "oklch(0.5 0.01 250)",
+            "--rarity-uncommon": "oklch(0.5 0.15 150)",
+            "--rarity-rare": "oklch(0.5 0.17 250)",
+            "--rarity-epic": "oklch(0.5 0.21 305)",
+            "--rarity-legendary": "oklch(0.5 0.14 55)",
+            "background-color": "var(--background)",
+            "color": "var(--foreground)"
+          }
+        }
+      }
     }
   ]
 }

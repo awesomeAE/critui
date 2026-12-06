@@ -26,7 +26,7 @@ export function CooldownIndicator({
       aria-label={active ? `${label}, ready in ${Math.ceil(remaining)} seconds` : `${label}, ready`}
       data-state={active ? "cooldown" : "ready"}
       className={cn(
-        "relative flex size-14 items-center justify-center overflow-hidden rounded-sm border bg-muted [&_svg]:size-6",
+        "relative flex size-14 items-center justify-center overflow-hidden rounded-[var(--crit-radius,var(--radius-sm))] border-[length:var(--crit-border,1px)] shadow-[var(--crit-shadow,0_0_#0000)] bg-muted [&_svg]:size-6",
         active ? "border-border text-muted-foreground" : "border-primary text-foreground",
         className,
       )}
@@ -44,7 +44,7 @@ export function CooldownIndicator({
           />
           <span
             aria-hidden
-            className="absolute font-mono text-base font-semibold text-foreground tabular-nums"
+            className="absolute font-[family-name:var(--crit-font,var(--font-mono))] [font-style:var(--crit-italic,normal)] text-base font-semibold text-foreground tabular-nums"
           >
             {remaining < 10 ? remaining.toFixed(1) : Math.ceil(remaining)}
           </span>

@@ -19,8 +19,9 @@ export function HealthMeter({
 }) {
   const health = percent(value, max);
   const hasShield = shield !== undefined && shieldMax !== undefined;
-  const bar = "h-full transition-[width] duration-300 ease-out motion-reduce:transition-none";
-  const track = "overflow-hidden rounded-sm border border-border bg-muted";
+  const bar = "h-full [background-image:var(--crit-fill,none)] transition-[width] duration-300 ease-out motion-reduce:transition-none";
+  const track =
+    "overflow-hidden rounded-[var(--crit-radius,var(--radius-sm))] border-[length:var(--crit-border,1px)] shadow-[var(--crit-shadow,0_0_#0000)] border-border bg-muted [transform:skewX(var(--crit-skew,0deg))]";
 
   return (
     <div className={cn("grid w-48 gap-1", className)} {...props}>
@@ -31,7 +32,7 @@ export function HealthMeter({
           aria-valuemin={0}
           aria-valuemax={shieldMax}
           aria-valuenow={shield}
-          className={cn(track, "h-1.5")}
+          className={cn(track, "h-[calc(var(--crit-bar,0.5rem)*0.75)]")}
         >
           <div className={cn(bar, "bg-primary")} style={{ width: `${percent(shield, shieldMax)}%` }} />
         </div>
@@ -42,7 +43,7 @@ export function HealthMeter({
         aria-valuemin={0}
         aria-valuemax={max}
         aria-valuenow={value}
-        className={cn(track, "h-3")}
+        className={cn(track, "h-[calc(var(--crit-bar,0.5rem)*1.5)]")}
       >
         <div
           className={cn(
@@ -52,7 +53,7 @@ export function HealthMeter({
           style={{ width: `${health}%` }}
         />
       </div>
-      <div className="flex justify-between font-mono text-xs tabular-nums">
+      <div className="flex justify-between font-[family-name:var(--crit-font,var(--font-mono))] [font-style:var(--crit-italic,normal)] text-xs tabular-nums">
         <span className="font-semibold">
           {value}
           <span className="text-muted-foreground"> / {max}</span>

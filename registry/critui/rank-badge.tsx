@@ -10,7 +10,7 @@ export function RankBadge({
   return (
     <span
       className={cn(
-        "inline-flex h-6 items-stretch overflow-hidden rounded-sm border border-border font-mono text-xs uppercase",
+        "inline-flex h-6 items-stretch overflow-hidden rounded-[var(--crit-radius,var(--radius-sm))] border-[length:var(--crit-border,1px)] shadow-[var(--crit-shadow,0_0_#0000)] border-border font-[family-name:var(--crit-font,var(--font-mono))] [font-style:var(--crit-italic,normal)] text-xs uppercase",
         className,
       )}
       {...props}

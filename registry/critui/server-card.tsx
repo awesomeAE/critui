@@ -4,9 +4,9 @@ import { cn } from "@/lib/utils";
 
 export type ServerStatus = "online" | "full" | "offline";
 
-const tag = "font-mono text-[0.6875rem] tracking-wide uppercase";
+const tag = "font-[family-name:var(--crit-font,var(--font-mono))] [font-style:var(--crit-italic,normal)] text-[0.6875rem] tracking-wide uppercase";
 const action =
-  "inline-flex h-8 items-center justify-center gap-2 rounded-sm border px-3 font-mono text-xs font-semibold tracking-wide uppercase outline-none transition-colors focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background disabled:cursor-not-allowed disabled:opacity-50 motion-reduce:transition-none";
+  "inline-flex h-8 items-center justify-center gap-2 rounded-[var(--crit-radius,var(--radius-sm))] border-[length:var(--crit-border,1px)] shadow-[var(--crit-shadow,0_0_#0000)] px-3 font-[family-name:var(--crit-font,var(--font-mono))] [font-style:var(--crit-italic,normal)] text-xs font-semibold tracking-wide uppercase outline-none transition-colors focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background disabled:cursor-not-allowed disabled:opacity-50 motion-reduce:transition-none";
 
 export function ServerCard({
   name,
@@ -46,7 +46,7 @@ export function ServerCard({
     <div
       data-status={status}
       className={cn(
-        "flex items-center gap-3 rounded-sm border border-border bg-card p-3 text-card-foreground",
+        "flex items-center gap-3 rounded-[var(--crit-radius,var(--radius-sm))] border-[length:var(--crit-border,1px)] shadow-[var(--crit-shadow,0_0_#0000)] border-border bg-card p-3 text-card-foreground",
         offline && "opacity-60",
         className,
       )}
@@ -58,7 +58,7 @@ export function ServerCard({
           aria-label={`Favorite ${name}`}
           aria-pressed={!!favorite}
           onClick={() => onFavoriteChange(!favorite)}
-          className="rounded-sm p-1 text-muted-foreground outline-none hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring aria-pressed:text-warning"
+          className="rounded-[var(--crit-radius,var(--radius-sm))] p-1 text-muted-foreground outline-none hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring aria-pressed:text-warning"
         >
           <Star aria-hidden className={cn("size-4", favorite && "fill-current")} />
         </button>
@@ -117,14 +117,14 @@ export function ServerCardSkeleton({ className, ...props }: ComponentProps<"div"
     <div
       aria-hidden
       className={cn(
-        "flex h-[3.625rem] animate-pulse items-center gap-3 rounded-sm border border-border bg-card p-3 motion-reduce:animate-none",
+        "flex h-[3.625rem] animate-pulse items-center gap-3 rounded-[var(--crit-radius,var(--radius-sm))] border-[length:var(--crit-border,1px)] shadow-[var(--crit-shadow,0_0_#0000)] border-border bg-card p-3 motion-reduce:animate-none",
         className,
       )}
       {...props}
     >
-      <span className="h-3 w-40 max-w-[50%] rounded-sm bg-muted" />
-      <span className="ml-auto h-3 w-12 rounded-sm bg-muted" />
-      <span className="h-8 w-16 rounded-sm bg-muted" />
+      <span className="h-3 w-40 max-w-[50%] rounded-[var(--crit-radius,var(--radius-sm))] bg-muted" />
+      <span className="ml-auto h-3 w-12 rounded-[var(--crit-radius,var(--radius-sm))] bg-muted" />
+      <span className="h-8 w-16 rounded-[var(--crit-radius,var(--radius-sm))] bg-muted" />
     </div>
   );
 }

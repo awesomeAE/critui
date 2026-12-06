@@ -27,7 +27,7 @@ export function PlayerCard({
   return (
     <div
       className={cn(
-        "flex items-center gap-3 rounded-sm border border-border bg-card p-3 text-card-foreground",
+        "flex items-center gap-3 rounded-[var(--crit-radius,var(--radius-sm))] border-[length:var(--crit-border,1px)] shadow-[var(--crit-shadow,0_0_#0000)] border-border bg-card p-3 text-card-foreground",
         status === "offline" && "opacity-60",
         className,
       )}
@@ -35,7 +35,7 @@ export function PlayerCard({
     >
       <span
         aria-hidden
-        className="flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-sm border border-border bg-muted font-mono text-sm font-semibold uppercase"
+        className="flex size-10 shrink-0 items-center justify-center overflow-hidden rounded-[var(--crit-radius,var(--radius-sm))] border-[length:var(--crit-border,1px)] shadow-[var(--crit-shadow,0_0_#0000)] border-border bg-muted font-[family-name:var(--crit-font,var(--font-mono))] [font-style:var(--crit-italic,normal)] text-sm font-semibold uppercase"
       >
         {avatarUrl ? (
           // Plain <img> keeps the component usable outside Next.js.

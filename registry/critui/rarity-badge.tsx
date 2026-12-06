@@ -21,7 +21,7 @@ export function RarityBadge({
     <span
       data-rarity={rarity}
       className={cn(
-        "inline-flex h-5 items-center rounded-sm border px-1.5 font-mono text-[0.6875rem] font-semibold tracking-widest uppercase",
+        "inline-flex h-5 items-center rounded-[var(--crit-radius,var(--radius-sm))] border-[length:var(--crit-border,1px)] shadow-[var(--crit-shadow,0_0_#0000)] px-1.5 font-[family-name:var(--crit-font,var(--font-mono))] [font-style:var(--crit-italic,normal)] text-[0.6875rem] font-semibold tracking-widest uppercase",
         rarityStyles[rarity].text,
         rarityStyles[rarity].border,
         className,

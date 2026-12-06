@@ -13,7 +13,7 @@ export function XpBar({
 
   return (
     <div className={cn("grid gap-1.5", className)} {...props}>
-      <div className="flex items-baseline justify-between font-mono text-xs uppercase">
+      <div className="flex items-baseline justify-between font-[family-name:var(--crit-font,var(--font-mono))] [font-style:var(--crit-italic,normal)] text-xs uppercase">
         {level !== undefined && (
           <span className="font-semibold tracking-wide text-foreground">
             Lvl {level}
@@ -28,10 +28,10 @@ export function XpBar({
         aria-valuemax={max}
         aria-valuenow={value}
         aria-valuetext={text}
-        className="h-2 overflow-hidden rounded-sm border border-border bg-muted"
+        className="h-[var(--crit-bar,0.5rem)] overflow-hidden rounded-[var(--crit-radius,var(--radius-sm))] border-[length:var(--crit-border,1px)] shadow-[var(--crit-shadow,0_0_#0000)] border-border bg-muted [transform:skewX(var(--crit-skew,0deg))]"
       >
         <div
-          className="h-full bg-primary transition-[width] duration-700 ease-out motion-reduce:transition-none"
+          className="h-full bg-primary [background-image:var(--crit-fill,none)] transition-[width] duration-700 ease-out motion-reduce:transition-none"
           style={{ width: `${percent}%` }}
         />
       </div>

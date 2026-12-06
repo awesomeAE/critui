@@ -20,7 +20,7 @@ export function OnlineStatusBadge({
     <span
       data-status={status}
       className={cn(
-        "inline-flex items-center gap-1.5 font-mono text-xs tracking-wide text-muted-foreground uppercase",
+        "inline-flex items-center gap-1.5 font-[family-name:var(--crit-font,var(--font-mono))] [font-style:var(--crit-italic,normal)] text-xs tracking-wide text-muted-foreground uppercase",
         className,
       )}
       {...props}
