@@ -78,7 +78,7 @@ export function ServerCard({
       >
         <Users aria-hidden className="size-3.5" />
         {offline ? "Offline" : `${players}/${maxPlayers}`}
-        {status === "full" && <span className="sr-only"> (full)</span>}
+        {!offline && <span className="sr-only"> players{status === "full" && " (full)"}</span>}
       </span>
       {ping !== undefined && !offline && (
         <span

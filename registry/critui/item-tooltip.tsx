@@ -40,8 +40,8 @@ export function ItemTooltip({
       </div>
       {stats && stats.length > 0 && (
         <dl className="grid gap-0.5 border-t border-border pt-2 text-xs">
-          {stats.map((stat) => (
-            <div key={stat.label} className="flex justify-between gap-4">
+          {stats.map((stat, index) => (
+            <div key={index} className="flex justify-between gap-4">
               <dt className="text-muted-foreground">{stat.label}</dt>
               <dd className="font-[family-name:var(--crit-font,var(--font-mono))] [font-style:var(--crit-italic,normal)] tabular-nums">{stat.value}</dd>
             </div>

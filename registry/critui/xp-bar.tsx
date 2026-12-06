@@ -26,7 +26,7 @@ export function XpBar({
         aria-label="Experience"
         aria-valuemin={0}
         aria-valuemax={max}
-        aria-valuenow={value}
+        aria-valuenow={Math.min(Math.max(value, 0), Math.max(max, 0))}
         aria-valuetext={text}
         className="h-[var(--crit-bar,0.5rem)] overflow-hidden rounded-[var(--crit-radius,var(--radius-sm))] border-[length:var(--crit-border,1px)] shadow-[var(--crit-shadow,0_0_#0000)] border-border bg-muted [transform:skewX(var(--crit-skew,0deg))]"
       >

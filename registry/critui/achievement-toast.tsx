@@ -31,7 +31,8 @@ export function AchievementToast({
     if (!open || duration <= 0) return;
     const timer = setTimeout(() => dismiss.current?.(), duration);
     return () => clearTimeout(timer);
-  }, [open, duration]);
+  // A new title is a new toast, so its timer starts over.
+  }, [open, duration, title]);
 
   return (
     // The live region stays mounted so screen readers announce the toast when it opens.

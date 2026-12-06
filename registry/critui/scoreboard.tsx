@@ -54,14 +54,14 @@ export function Scoreboard({
             <th scope="col" className={cn(head, "text-left")}>
               Player
             </th>
-            <th scope="col" className={head}>
+            <th scope="col" aria-label="Kills" className={head}>
               <abbr title="Kills" className="no-underline">K</abbr>
             </th>
-            <th scope="col" className={head}>
+            <th scope="col" aria-label="Deaths" className={head}>
               <abbr title="Deaths" className="no-underline">D</abbr>
             </th>
             {showAssists && (
-              <th scope="col" className={head}>
+              <th scope="col" aria-label="Assists" className={head}>
                 <abbr title="Assists" className="no-underline">A</abbr>
               </th>
             )}

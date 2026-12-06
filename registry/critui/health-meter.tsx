@@ -3,12 +3,15 @@ import { cn } from "@/lib/utils";
 
 const percent = (value: number, max: number) =>
   max > 0 ? Math.min(100, Math.max(0, (value / max) * 100)) : 0;
+// ARIA wants the value inside its range; overheal and negatives stay in the text.
+const within = (value: number, max: number) => Math.min(Math.max(value, 0), Math.max(max, 0));
 
 export function HealthMeter({
   value,
   max,
   shield,
   shieldMax,
+  label = "Health",
   className,
   ...props
 }: ComponentProps<"div"> & {
@@ -16,6 +19,8 @@ export function HealthMeter({
   max: number;
   shield?: number;
   shieldMax?: number;
+  /** Accessible name; name the owner when several meters share a screen. */
+  label?: string;
 }) {
   const health = percent(value, max);
   const hasShield = shield !== undefined && shieldMax !== undefined;
@@ -28,10 +33,11 @@ export function HealthMeter({
       {hasShield && (
         <div
           role="meter"
-          aria-label="Shield"
+          aria-label={`${label} shield`}
           aria-valuemin={0}
           aria-valuemax={shieldMax}
-          aria-valuenow={shield}
+          aria-valuenow={within(shield, shieldMax)}
+          aria-valuetext={`${shield} / ${shieldMax}`}
           className={cn(track, "h-[calc(var(--crit-bar,0.5rem)*0.75)]")}
         >
           <div className={cn(bar, "bg-primary")} style={{ width: `${percent(shield, shieldMax)}%` }} />
@@ -39,10 +45,11 @@ export function HealthMeter({
       )}
       <div
         role="meter"
-        aria-label="Health"
+        aria-label={label}
         aria-valuemin={0}
         aria-valuemax={max}
-        aria-valuenow={value}
+        aria-valuenow={within(value, max)}
+        aria-valuetext={`${value} / ${max}`}
         className={cn(track, "h-[calc(var(--crit-bar,0.5rem)*1.5)]")}
       >
         <div

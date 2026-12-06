@@ -7,7 +7,7 @@ const statuses: Record<OnlineStatus, { label: string; dot: string }> = {
   online: { label: "Online", dot: "bg-success" },
   "in-game": { label: "In game", dot: "bg-primary" },
   away: { label: "Away", dot: "bg-warning" },
-  offline: { label: "Offline", dot: "border border-muted-foreground" },
+  offline: { label: "Offline", dot: "border-[length:var(--crit-border,1px)] border-muted-foreground" },
 };
 
 export function OnlineStatusBadge({

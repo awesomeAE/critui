@@ -71,12 +71,22 @@ Compare them live at [critui.com/docs/styles](https://critui.com/docs/styles).
 | Match Banner | `match-banner` |
 | Chat Log | `chat-log` |
 | Currency Counter | `currency-counter` |
+| Boss Health Bar | `boss-health-bar` |
+| Stat Bar | `stat-bar` |
+| Status Meter | `status-meter` |
+| Action Progress | `action-progress` |
+| Hotbar | `hotbar` |
+| Compass | `compass` |
+| Speedometer | `speedometer` |
+| Notification Feed | `notification-feed` |
+| Leaderboard | `leaderboard` |
+| Voice Indicator | `voice-indicator` |
 
 Every component takes its data and callbacks through props, has no framework imports and works in Vite as well as Next.js. Colours come from your shadcn theme tokens.
 
 ## Pro
 
-Complete screens (party lobby, server browser, player progression) are available at [critui.com/pro](https://critui.com/pro).
+Complete screens (game HUD, inventory, character select, party lobby, server browser, player progression) are available at [critui.com/pro](https://critui.com/pro).
 
 ## License
 

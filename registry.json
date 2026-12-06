@@ -231,7 +231,8 @@
       "title": "Inventory Grid",
       "description": "Grid of item slots with empty slots, selection and tooltips.",
       "registryDependencies": [
-        "https://critui.com/r/item-slot.json"
+        "https://critui.com/r/item-slot.json",
+        "https://critui.com/r/rarity-badge.json"
       ],
       "files": [
         {
@@ -307,6 +308,16 @@
       "type": "registry:component",
       "title": "Scoreboard",
       "description": "Match table with kills, deaths, assists, score and ping, the local player highlighted.",
+      "cssVars": {
+        "light": {
+          "success": "oklch(0.6 0.16 150)",
+          "warning": "oklch(0.7 0.16 75)"
+        },
+        "dark": {
+          "success": "oklch(0.8 0.17 150)",
+          "warning": "oklch(0.83 0.15 80)"
+        }
+      },
       "files": [
         {
           "path": "registry/critui/scoreboard.tsx",
@@ -319,6 +330,16 @@
       "type": "registry:component",
       "title": "Ping Indicator",
       "description": "Signal bars and latency readout coloured from good to bad.",
+      "cssVars": {
+        "light": {
+          "success": "oklch(0.6 0.16 150)",
+          "warning": "oklch(0.7 0.16 75)"
+        },
+        "dark": {
+          "success": "oklch(0.8 0.17 150)",
+          "warning": "oklch(0.83 0.15 80)"
+        }
+      },
       "files": [
         {
           "path": "registry/critui/ping-indicator.tsx",
@@ -331,6 +352,9 @@
       "type": "registry:component",
       "title": "Loot Pickup",
       "description": "Pickup feed with rarity colours, icons and stack counts.",
+      "dependencies": [
+        "tw-animate-css"
+      ],
       "registryDependencies": [
         "https://critui.com/r/rarity-badge.json"
       ],
@@ -346,6 +370,9 @@
       "type": "registry:component",
       "title": "Match Banner",
       "description": "Announced victory, defeat or round banner.",
+      "dependencies": [
+        "tw-animate-css"
+      ],
       "files": [
         {
           "path": "registry/critui/match-banner.tsx",
@@ -371,11 +398,219 @@
       "title": "Currency Counter",
       "description": "Currency amount with an icon and the last gain or loss.",
       "dependencies": [
+        "lucide-react",
+        "tw-animate-css"
+      ],
+      "cssVars": {
+        "light": {
+          "success": "oklch(0.6 0.16 150)",
+          "warning": "oklch(0.7 0.16 75)"
+        },
+        "dark": {
+          "success": "oklch(0.8 0.17 150)",
+          "warning": "oklch(0.83 0.15 80)"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/critui/currency-counter.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "boss-health-bar",
+      "type": "registry:component",
+      "title": "Boss Health Bar",
+      "description": "Wide boss health bar with name, subtitle, percentage and phase dividers.",
+      "files": [
+        {
+          "path": "registry/critui/boss-health-bar.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "stat-bar",
+      "type": "registry:component",
+      "title": "Stat Bar",
+      "description": "Labelled bar for stamina, mana or weight with icon, value and tone.",
+      "cssVars": {
+        "light": {
+          "success": "oklch(0.6 0.16 150)",
+          "warning": "oklch(0.7 0.16 75)"
+        },
+        "dark": {
+          "success": "oklch(0.8 0.17 150)",
+          "warning": "oklch(0.83 0.15 80)"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/critui/stat-bar.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "status-meter",
+      "type": "registry:component",
+      "title": "Status Meter",
+      "description": "Square icon tile that fills from the bottom, for hunger, thirst or armour.",
+      "cssVars": {
+        "light": {
+          "success": "oklch(0.6 0.16 150)",
+          "warning": "oklch(0.7 0.16 75)"
+        },
+        "dark": {
+          "success": "oklch(0.8 0.17 150)",
+          "warning": "oklch(0.83 0.15 80)"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/critui/status-meter.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "action-progress",
+      "type": "registry:component",
+      "title": "Action Progress",
+      "description": "Cast or interaction progress bar with label, percentage and a hint slot.",
+      "files": [
+        {
+          "path": "registry/critui/action-progress.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "hotbar",
+      "type": "registry:component",
+      "title": "Hotbar",
+      "description": "Row of item slots with key labels and a selected slot.",
+      "registryDependencies": [
+        "https://critui.com/r/item-slot.json",
+        "https://critui.com/r/rarity-badge.json"
+      ],
+      "files": [
+        {
+          "path": "registry/critui/hotbar.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "compass",
+      "type": "registry:component",
+      "title": "Compass",
+      "description": "Heading strip with cardinal marks, ticks, a centre pointer, markers and a location line.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "cssVars": {
+        "light": {
+          "success": "oklch(0.6 0.16 150)",
+          "warning": "oklch(0.7 0.16 75)"
+        },
+        "dark": {
+          "success": "oklch(0.8 0.17 150)",
+          "warning": "oklch(0.83 0.15 80)"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/critui/compass.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "speedometer",
+      "type": "registry:component",
+      "title": "Speedometer",
+      "description": "Large speed readout with a speed bar, gear tile and fuel bar.",
+      "cssVars": {
+        "light": {
+          "success": "oklch(0.6 0.16 150)",
+          "warning": "oklch(0.7 0.16 75)"
+        },
+        "dark": {
+          "success": "oklch(0.8 0.17 150)",
+          "warning": "oklch(0.83 0.15 80)"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/critui/speedometer.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "notification-feed",
+      "type": "registry:component",
+      "title": "Notification Feed",
+      "description": "Toned notification stack with icons, descriptions and optional dismiss buttons.",
+      "dependencies": [
+        "lucide-react",
+        "tw-animate-css"
+      ],
+      "cssVars": {
+        "light": {
+          "success": "oklch(0.6 0.16 150)",
+          "warning": "oklch(0.7 0.16 75)"
+        },
+        "dark": {
+          "success": "oklch(0.8 0.17 150)",
+          "warning": "oklch(0.83 0.15 80)"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/critui/notification-feed.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "leaderboard",
+      "type": "registry:component",
+      "title": "Leaderboard",
+      "description": "Ranked table with value, rank change arrows and the local player highlighted.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "cssVars": {
+        "light": {
+          "success": "oklch(0.6 0.16 150)",
+          "warning": "oklch(0.7 0.16 75)"
+        },
+        "dark": {
+          "success": "oklch(0.8 0.17 150)",
+          "warning": "oklch(0.83 0.15 80)"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/critui/leaderboard.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "voice-indicator",
+      "type": "registry:component",
+      "title": "Voice Indicator",
+      "description": "Microphone tile showing idle, talking and muted, with range bars and radio channel.",
+      "dependencies": [
         "lucide-react"
       ],
       "files": [
         {
-          "path": "registry/critui/currency-counter.tsx",
+          "path": "registry/critui/voice-indicator.tsx",
           "type": "registry:component"
         }
       ]

@@ -43,6 +43,7 @@ export function PartyHud({
                 max={member.maxHealth}
                 shield={member.shield}
                 shieldMax={member.shieldMax}
+                label={`${member.name} health`}
                 className="w-full"
               />
             )}
