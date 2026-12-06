@@ -57,6 +57,11 @@ Compare them live at [critui.com/docs/styles](https://critui.com/docs/styles).
 | Item Slot | `item-slot` |
 | Rarity Badge | `rarity-badge` |
 | Item Tooltip | `item-tooltip` |
+| Inventory Grid | `inventory-grid` |
+| Quest Tracker | `quest-tracker` |
+| Ammo Counter | `ammo-counter` |
+| Party HUD | `party-hud` |
+| Kill Feed | `kill-feed` |
 
 Every component takes its data and callbacks through props, has no framework imports and works in Vite as well as Next.js. Colours come from your shadcn theme tokens.
 

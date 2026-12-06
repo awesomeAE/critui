@@ -211,6 +211,98 @@
       ]
     },
     {
+      "name": "kill-feed",
+      "type": "registry:component",
+      "title": "Kill Feed",
+      "description": "Eliminations list with weapon, headshot marker and the local player highlighted.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/critui/kill-feed.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "inventory-grid",
+      "type": "registry:component",
+      "title": "Inventory Grid",
+      "description": "Grid of item slots with empty slots, selection and tooltips.",
+      "registryDependencies": [
+        "https://critui.com/r/item-slot.json"
+      ],
+      "files": [
+        {
+          "path": "registry/critui/inventory-grid.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "quest-tracker",
+      "type": "registry:component",
+      "title": "Quest Tracker",
+      "description": "Quest title with checked and counted objectives.",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "cssVars": {
+        "light": {
+          "success": "oklch(0.6 0.16 150)",
+          "warning": "oklch(0.7 0.16 75)"
+        },
+        "dark": {
+          "success": "oklch(0.8 0.17 150)",
+          "warning": "oklch(0.83 0.15 80)"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/critui/quest-tracker.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "ammo-counter",
+      "type": "registry:component",
+      "title": "Ammo Counter",
+      "description": "Magazine and reserve count with a fill bar and low-ammo colours.",
+      "cssVars": {
+        "light": {
+          "success": "oklch(0.6 0.16 150)",
+          "warning": "oklch(0.7 0.16 75)"
+        },
+        "dark": {
+          "success": "oklch(0.8 0.17 150)",
+          "warning": "oklch(0.83 0.15 80)"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/critui/ammo-counter.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "party-hud",
+      "type": "registry:component",
+      "title": "Party HUD",
+      "description": "Party member strip with health, shield, leader and down states.",
+      "registryDependencies": [
+        "https://critui.com/r/health-meter.json"
+      ],
+      "files": [
+        {
+          "path": "registry/critui/party-hud.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
       "name": "tactical",
       "type": "registry:theme",
       "title": "Tactical",
