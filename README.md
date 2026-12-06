@@ -21,7 +21,7 @@ npx shadcn@latest add @critui/xp-bar @critui/health-meter
 
 ## Styles
 
-Every component reads its colours, corners, borders, font and bar fills from CSS variables, so one set of components takes five looks. Tactical sets your theme's root colours; the other four apply to everything inside an element with their `data-style` and bring their own Google font.
+Every component reads its colours, corners, borders, font and bar fills from CSS variables, so one set of components takes eight looks. Tactical sets your theme's root colours; the other seven apply to everything inside an element with their `data-style` and bring their own Google font.
 
 | Style | Look | Install name |
 | --- | --- | --- |
@@ -30,6 +30,9 @@ Every component reads its colours, corners, borders, font and bar fills from CSS
 | Voxel | Blocky sandbox: square edges, bevels, segmented bars, pixel font | `style-voxel` |
 | Storm | Battle royale: slanted bars, drop shadows, glossy fills | `style-storm` |
 | Brick | Kids' sandbox: chunky rounded blocks, thick outlines, round font | `style-brick` |
+| Rune | Fantasy RPG: gilded double frames, metallic bars, engraved serif | `style-rune` |
+| Neon | Cyberpunk: hard angles, glowing edges, scanline bars | `style-neon` |
+| Arcade | 8-bit: white pixel frames, offset shadows, chunky segments | `style-arcade` |
 
 ```bash
 npx shadcn@latest add https://critui.com/r/style-voxel.json
@@ -62,6 +65,12 @@ Compare them live at [critui.com/docs/styles](https://critui.com/docs/styles).
 | Ammo Counter | `ammo-counter` |
 | Party HUD | `party-hud` |
 | Kill Feed | `kill-feed` |
+| Scoreboard | `scoreboard` |
+| Ping Indicator | `ping-indicator` |
+| Loot Pickup | `loot-pickup` |
+| Match Banner | `match-banner` |
+| Chat Log | `chat-log` |
+| Currency Counter | `currency-counter` |
 
 Every component takes its data and callbacks through props, has no framework imports and works in Vite as well as Next.js. Colours come from your shadcn theme tokens.
 
