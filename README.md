@@ -6,17 +6,10 @@ Live previews and docs: [critui.com](https://critui.com)
 
 ## Install
 
-Your project needs [shadcn/ui](https://ui.shadcn.com/docs/installation) set up. Then add any component by URL:
+Your project needs [shadcn/ui](https://ui.shadcn.com/docs/installation) set up. Then add components by name:
 
 ```bash
-npx shadcn@latest add https://critui.com/r/player-card.json
-```
-
-Or register the namespace once and install by name:
-
-```bash
-npx shadcn@latest registry add @critui=https://critui.com/r/{name}.json
-npx shadcn@latest add @critui/xp-bar @critui/health-meter
+npx shadcn@latest add @critui/player-card @critui/xp-bar
 ```
 
 ## Styles
@@ -35,7 +28,7 @@ Every component reads its colours, corners, borders, font and bar fills from CSS
 | Arcade | 8-bit: white pixel frames, offset shadows, chunky segments | `style-arcade` |
 
 ```bash
-npx shadcn@latest add https://critui.com/r/style-voxel.json
+npx shadcn@latest add @critui/style-voxel
 ```
 
 ```tsx
